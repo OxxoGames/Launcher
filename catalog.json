@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T15:20:09+00:00",
+  "updated": "2026-12-02T15:53:15+00:00",
   "launcher": {
     "version": "1.1.2",
     "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.1.2/Launcher.exe",
@@ -12,7 +12,7 @@
     {
       "id": "futbol7",
       "name": "Osvaldo Manager 27",
-      "description": "Simulador de gestión de fútbol 7 con motor de partidos visual en vivo.",
+      "description": "Dirigí tu club de fútbol 7: armá el plantel, elegí la táctica y mirá cada partido en vivo con el motor visual. Temporada tras temporada, llevá a tu equipo a lo más alto.",
       "version": "0.8",
       "notes": "Ahora se llama Osvaldo Manager 27. Tus partidas se pasan solas.",
       "exe": "OsvaldoManager27.exe",
@@ -20,7 +20,60 @@
       "sha256": "73efcda0692a2648668b2d590ef5fb69cc0d3fd0ae2a09c63e284bf9c59fcdf1",
       "size": 40071581,
       "cover": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/covers/futbol7.webp?v=cd446d1f",
-      "published": "2026-12-01"
+      "published": "2026-12-01",
+      "genres": [
+        "Deportes",
+        "Gestión",
+        "Simulación"
+      ],
+      "info": [
+        {
+          "label": "Desarrollador",
+          "value": "OXXO GAMES"
+        },
+        {
+          "label": "Jugadores",
+          "value": "1"
+        },
+        {
+          "label": "Idioma",
+          "value": "Español"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/futbol7/1.webp?v=bc93ecbf"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/futbol7/2.webp?v=1d8602fe"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/futbol7/3.webp?v=d527c29d"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/futbol7/4.webp?v=0c319fb4"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/futbol7/5.webp?v=55b70f2a"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/futbol7/6.webp?v=d5fe2e59"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/futbol7/7.webp?v=5b3b2505"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/futbol7/8.webp?v=f6dad141"
+        }
+      ]
     },
     {
       "id": "semanita",
