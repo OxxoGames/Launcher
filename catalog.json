@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T22:23:54+00:00",
+  "updated": "2026-12-02T22:32:44+00:00",
   "launcher": {
     "version": "1.3.0",
     "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.3.0/Launcher.exe",
@@ -13,14 +13,6 @@
       "id": "futbol7",
       "name": "Osvaldo Manager 27",
       "description": "Dirigí tu club de fútbol 7: armá el plantel, elegí la táctica y mirá cada partido en vivo con el motor visual. Temporada tras temporada, llevá a tu equipo a lo más alto.",
-      "version": "0.8",
-      "notes": "Ahora se llama Osvaldo Manager 27. Tus partidas se pasan solas.",
-      "exe": "OsvaldoManager27.exe",
-      "url": "https://github.com/OxxoGames/Launcher/releases/download/futbol7-v0.8/futbol7-0.8.zip",
-      "sha256": "73efcda0692a2648668b2d590ef5fb69cc0d3fd0ae2a09c63e284bf9c59fcdf1",
-      "size": 40071581,
-      "cover": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/covers/futbol7.webp?v=cd446d1f",
-      "published": "2026-12-01",
       "genres": [
         "Deportes",
         "Gestión",
@@ -73,7 +65,15 @@
           "type": "image",
           "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/futbol7/8.webp?v=f6dad141"
         }
-      ]
+      ],
+      "version": "0.9.5",
+      "notes": "Penales: el que patea toma carrera, y en la tanda la atajada decisiva ya se ve antes del pitazo\nRoja directa por evitar una ocasión manifiesta de gol\nLas escapadas mano a mano van derecho al arco y terminan más veces en remate\nEl arquero con la pelota en las manos: nadie se la saca, la suelta a los 6 segundos y no puede agarrar una cesión\nFichajes: si ofrecés el sueldo que pide, firma al instante; nueva cláusula de rescisión; 7 días de espera tras una negociación fallida\nDorsales sin repetir, y podés cambiarlos desde la ficha del jugador\nAutoguardado cada 3 lunes en una copia aparte, sin pisar tu partida\nInforme por correo al terminar la Liga y la Copa\nVender un jugador ya no traba el día, y la IA respeta sus lugares libres",
+      "exe": "OsvaldoManager27.exe",
+      "url": "https://github.com/OxxoGames/Launcher/releases/download/futbol7-v0.9.5/futbol7-0.9.5.zip",
+      "sha256": "7a51e9dea04e0e4c6ee9070588e42c77d15fab9391dc00c0cb65f01340175edc",
+      "size": 40120563,
+      "cover": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/covers/futbol7.webp?v=cd446d1f",
+      "published": "2026-12-02"
     },
     {
       "id": "semanita",
@@ -139,6 +139,24 @@
     }
   ],
   "news": [
+    {
+      "id": "futbol7",
+      "name": "Osvaldo Manager 27",
+      "version": "0.9.5",
+      "type": "actualizacion",
+      "date": "2026-12-02T22:32:44+00:00",
+      "changes": [
+        "Penales: el que patea toma carrera, y en la tanda la atajada decisiva ya se ve antes del pitazo",
+        "Roja directa por evitar una ocasión manifiesta de gol",
+        "Las escapadas mano a mano van derecho al arco y terminan más veces en remate",
+        "El arquero con la pelota en las manos: nadie se la saca, la suelta a los 6 segundos y no puede agarrar una cesión",
+        "Fichajes: si ofrecés el sueldo que pide, firma al instante; nueva cláusula de rescisión; 7 días de espera tras una negociación fallida",
+        "Dorsales sin repetir, y podés cambiarlos desde la ficha del jugador",
+        "Autoguardado cada 3 lunes en una copia aparte, sin pisar tu partida",
+        "Informe por correo al terminar la Liga y la Copa",
+        "Vender un jugador ya no traba el día, y la IA respeta sus lugares libres"
+      ]
+    },
     {
       "id": "launcher",
       "name": "OXXO GAMES Launcher",
