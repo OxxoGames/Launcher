@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T01:47:43+00:00",
+  "updated": "2026-12-02T01:53:51+00:00",
   "launcher": {
     "version": "1.1.1",
     "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.1.1/Launcher.exe",
@@ -19,7 +19,7 @@
       "url": "https://github.com/OxxoGames/Launcher/releases/download/futbol7-v0.8/futbol7-0.8.zip",
       "sha256": "73efcda0692a2648668b2d590ef5fb69cc0d3fd0ae2a09c63e284bf9c59fcdf1",
       "size": 40071581,
-      "cover": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/covers/futbol7.webp?v=b981c967",
+      "cover": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/covers/futbol7.webp?v=cd446d1f",
       "published": "2026-12-01"
     },
     {
