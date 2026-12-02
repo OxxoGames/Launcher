@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T00:21:00+00:00",
+  "updated": "2026-12-02T00:21:30+00:00",
   "launcher": {
     "version": "1.0.0",
     "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.0.0/Launcher.exe",
@@ -19,6 +19,19 @@
       "url": "https://github.com/OxxoGames/Launcher/releases/download/futbol7-v0.7/futbol7-0.7.zip",
       "sha256": "e7ebb7faaf1545e60b0e718684a3f49e221ea50c6ce1859fe367ef27186a3e6c",
       "size": 38436640,
+      "cover": "",
+      "published": "2026-12-01"
+    },
+    {
+      "id": "semanita",
+      "name": "Una semanita en el Oxxo",
+      "description": "Terror en 3D: sobreviví el turno noche.",
+      "version": "0.8",
+      "notes": "Primera versión en el launcher",
+      "exe": "UnaSemanitaEnElOxxo.exe",
+      "url": "https://github.com/OxxoGames/Launcher/releases/download/semanita-v0.8/semanita-0.8.zip",
+      "sha256": "2ec50b55756d0b064f0a30bd19685622b2cab9b4f6bf4cd39561c364f4c50829",
+      "size": 84000818,
       "cover": "",
       "published": "2026-12-01"
     }
