@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T15:53:36+00:00",
+  "updated": "2026-12-02T15:54:06+00:00",
   "launcher": {
-    "version": "1.1.2",
-    "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.1.2/Launcher.exe",
-    "sha256": "e9c914ec42abc0d286724846234918cd81b8e681ccb4f8a4a156281f6e03c7a2",
-    "size": 84870016,
-    "notes": "Recientemente jugados muestra el nombre actual de cada juego."
+    "version": "1.2.0",
+    "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.2.0/Launcher.exe",
+    "sha256": "cfc5879716818a72f3d9e1065904ceadab6a587458aa594f47b707090fa0a747",
+    "size": 84892112,
+    "notes": "Nueva página de cada juego: fotos, video, descripción, géneros y ficha. Hacé clic en un juego para verla."
   },
   "games": [
     {
