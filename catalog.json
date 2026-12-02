@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T15:53:15+00:00",
+  "updated": "2026-12-02T15:53:36+00:00",
   "launcher": {
     "version": "1.1.2",
     "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.1.2/Launcher.exe",
@@ -78,7 +78,7 @@
     {
       "id": "semanita",
       "name": "Una semanita en el Oxxo",
-      "description": "Terror en 3D: sobreviví el turno noche.",
+      "description": "Te toca el turno noche en el Oxxo. Vigilá las cámaras, administrá la energía y cerrá las puertas a tiempo: tus amigos ya no son los mismos y vienen por vos. ¿Sobrevivís hasta las 6?",
       "version": "0.8",
       "notes": "Primera versión en el launcher",
       "exe": "UnaSemanitaEnElOxxo.exe",
@@ -86,7 +86,56 @@
       "sha256": "2ec50b55756d0b064f0a30bd19685622b2cab9b4f6bf4cd39561c364f4c50829",
       "size": 84000818,
       "cover": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/covers/semanita.webp?v=a94d7c16",
-      "published": "2026-12-01"
+      "published": "2026-12-01",
+      "genres": [
+        "Terror",
+        "Supervivencia"
+      ],
+      "info": [
+        {
+          "label": "Desarrollador",
+          "value": "OXXO GAMES"
+        },
+        {
+          "label": "Jugadores",
+          "value": "1"
+        },
+        {
+          "label": "Idioma",
+          "value": "Español"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/semanita/1.ogv?v=fa9e9b75",
+          "poster": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/semanita/1_poster.webp?v=96f8acd1"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/semanita/2.webp?v=23188168"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/semanita/3.webp?v=a183dafb"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/semanita/4.webp?v=25e690b6"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/semanita/5.webp?v=ca840293"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/semanita/6.webp?v=b297fb50"
+        },
+        {
+          "type": "image",
+          "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/semanita/7.webp?v=4cb35a99"
+        }
+      ]
     }
   ]
 }
