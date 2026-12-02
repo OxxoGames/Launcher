@@ -1,6 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T00:20:04+00:00",
-  "launcher": {},
+  "updated": "2026-12-02T00:20:34+00:00",
+  "launcher": {
+    "version": "1.0.0",
+    "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.0.0/Launcher.exe",
+    "sha256": "cf0e15a1d8c576d9e1c750f0a8bdea329a4baba06a24026bd4d12d40bac074ba",
+    "size": 84248896,
+    "notes": "Primera versión"
+  },
   "games": []
 }
