@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T15:54:06+00:00",
+  "updated": "2026-12-02T16:03:25+00:00",
   "launcher": {
-    "version": "1.2.0",
-    "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.2.0/Launcher.exe",
-    "sha256": "cfc5879716818a72f3d9e1065904ceadab6a587458aa594f47b707090fa0a747",
-    "size": 84892112,
-    "notes": "Nueva página de cada juego: fotos, video, descripción, géneros y ficha. Hacé clic en un juego para verla."
+    "version": "1.2.1",
+    "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.2.1/Launcher.exe",
+    "sha256": "7c8ee817f4b72200fce0e18ae17b46f6c125ed3fe749ad803c384d08a4b2d345",
+    "size": 84892480,
+    "notes": "Arreglos de pantalla en distintas resoluciones."
   },
   "games": [
     {
