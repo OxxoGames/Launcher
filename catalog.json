@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T00:21:30+00:00",
+  "updated": "2026-12-02T00:35:25+00:00",
   "launcher": {
     "version": "1.0.0",
     "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.0.0/Launcher.exe",
@@ -32,7 +32,7 @@
       "url": "https://github.com/OxxoGames/Launcher/releases/download/semanita-v0.8/semanita-0.8.zip",
       "sha256": "2ec50b55756d0b064f0a30bd19685622b2cab9b4f6bf4cd39561c364f4c50829",
       "size": 84000818,
-      "cover": "",
+      "cover": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/covers/semanita.webp?v=a94d7c16",
       "published": "2026-12-01"
     }
   ]
