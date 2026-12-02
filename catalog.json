@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T01:53:51+00:00",
+  "updated": "2026-12-02T15:20:09+00:00",
   "launcher": {
-    "version": "1.1.1",
-    "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.1.1/Launcher.exe",
-    "sha256": "ce3139bb27dfc23a605e4fadb43686497d22406b9cf4779681e2f81aae0872a9",
+    "version": "1.1.2",
+    "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.1.2/Launcher.exe",
+    "sha256": "e9c914ec42abc0d286724846234918cd81b8e681ccb4f8a4a156281f6e03c7a2",
     "size": 84870016,
-    "notes": "Íconos en el menú y logo corregido."
+    "notes": "Recientemente jugados muestra el nombre actual de cada juego."
   },
   "games": [
     {
