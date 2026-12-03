@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-03T06:05:41+00:00",
+  "updated": "2026-12-03T14:19:40+00:00",
   "launcher": {
     "version": "1.5.0",
     "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.5.0/Launcher.exe",
@@ -66,14 +66,14 @@
           "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/futbol7/8.webp?v=f6dad141"
         }
       ],
-      "version": "0.9.6",
-      "notes": "Mejoras en la inteligencia artificial en el motor de juego\nArreglo del problema de saques del medio\nAumento en la eficacia de pases",
+      "version": "0.10",
+      "notes": "Ahora se pueden fichar y ceder jugadores con el mercado cerrado: el pase se hace cuando abre el mercado.\nEl traspaso se paga entero al firmar y el club vendedor cobra en el momento.\nEl sueldo y la prima del jugador empiezan cuando llega a su club nuevo.\nMientras espera, el jugador sigue jugando para su club y nadie más puede negociar por él.\nSi al abrir el mercado no hay lugar para todos los fichajes, elegís a quiénes incorporar desde el correo.\nSi un pase se cae, se devuelve la plata, aunque eso deje al vendedor en negativo.\nLa IA también puede fichar y ceder con el mercado cerrado.\nLas negociaciones ya no se caen cuando cierra el mercado.\nEl Mercado muestra tus pases acordados y te avisa si te va a faltar lugar.",
       "exe": "OsvaldoManager27.exe",
-      "url": "https://github.com/OxxoGames/Launcher/releases/download/futbol7-v0.9.6/futbol7-0.9.6.zip",
-      "sha256": "9acba46b0bcfc0b8a1fcee69ddfe057bc17c448387a2dc338ddb8f6f353aab6f",
-      "size": 40131954,
+      "url": "https://github.com/OxxoGames/Launcher/releases/download/futbol7-v0.10/futbol7-0.10.zip",
+      "sha256": "ef6e1caabfd01ec0efeba387edb7ade5dddd363fe6e9ce5698c02b4da64448b7",
+      "size": 40161799,
       "cover": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/covers/futbol7.webp?v=cd446d1f",
-      "published": "2026-12-02"
+      "published": "2026-12-03"
     },
     {
       "id": "semanita",
@@ -139,6 +139,24 @@
     }
   ],
   "news": [
+    {
+      "id": "futbol7",
+      "name": "Osvaldo Manager 27",
+      "version": "0.10",
+      "type": "actualizacion",
+      "date": "2026-12-03T14:19:40+00:00",
+      "changes": [
+        "Ahora se pueden fichar y ceder jugadores con el mercado cerrado: el pase se hace cuando abre el mercado.",
+        "El traspaso se paga entero al firmar y el club vendedor cobra en el momento.",
+        "El sueldo y la prima del jugador empiezan cuando llega a su club nuevo.",
+        "Mientras espera, el jugador sigue jugando para su club y nadie más puede negociar por él.",
+        "Si al abrir el mercado no hay lugar para todos los fichajes, elegís a quiénes incorporar desde el correo.",
+        "Si un pase se cae, se devuelve la plata, aunque eso deje al vendedor en negativo.",
+        "La IA también puede fichar y ceder con el mercado cerrado.",
+        "Las negociaciones ya no se caen cuando cierra el mercado.",
+        "El Mercado muestra tus pases acordados y te avisa si te va a faltar lugar."
+      ]
+    },
     {
       "id": "launcher",
       "name": "OXXO GAMES Launcher",
