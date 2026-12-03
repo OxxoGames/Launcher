@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-03T00:08:34+00:00",
+  "updated": "2026-12-03T03:13:17+00:00",
   "launcher": {
     "version": "1.3.0",
     "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.3.0/Launcher.exe",
@@ -79,14 +79,6 @@
       "id": "semanita",
       "name": "Una semanita en el Oxxo",
       "description": "Te toca el turno noche en el Oxxo. Vigilá las cámaras, administrá la energía y cerrá las puertas a tiempo: tus amigos ya no son los mismos y vienen por vos. ¿Sobrevivís hasta las 6?",
-      "version": "0.8",
-      "notes": "Primera versión en el launcher",
-      "exe": "UnaSemanitaEnElOxxo.exe",
-      "url": "https://github.com/OxxoGames/Launcher/releases/download/semanita-v0.8/semanita-0.8.zip",
-      "sha256": "2ec50b55756d0b064f0a30bd19685622b2cab9b4f6bf4cd39561c364f4c50829",
-      "size": 84000818,
-      "cover": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/covers/semanita.webp?v=a94d7c16",
-      "published": "2026-12-01",
       "genres": [
         "Terror",
         "Supervivencia"
@@ -135,10 +127,30 @@
           "type": "image",
           "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/semanita/7.webp?v=4cb35a99"
         }
-      ]
+      ],
+      "version": "1.0",
+      "notes": "Noche 5 (20/20/20/20)\nCambios en la interfaz\nAnimacion final",
+      "exe": "UnaSemanitaEnElOxxo.exe",
+      "url": "https://github.com/OxxoGames/Launcher/releases/download/semanita-v1.0/semanita-1.0.zip",
+      "sha256": "7ac37ae2a3019d7588a11526170fea5c1516ab3d2992289748f82a25a5349090",
+      "size": 94759948,
+      "cover": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/covers/semanita.webp?v=a94d7c16",
+      "published": "2026-12-03"
     }
   ],
   "news": [
+    {
+      "id": "semanita",
+      "name": "Una semanita en el Oxxo",
+      "version": "1.0",
+      "type": "actualizacion",
+      "date": "2026-12-03T03:13:17+00:00",
+      "changes": [
+        "Noche 5 (20/20/20/20)",
+        "Cambios en la interfaz",
+        "Animacion final"
+      ]
+    },
     {
       "id": "futbol7",
       "name": "Osvaldo Manager 27",
