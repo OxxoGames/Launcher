@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-03T05:20:14+00:00",
+  "updated": "2026-12-03T05:22:24+00:00",
   "launcher": {
-    "version": "1.4.0",
-    "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.4.0/Launcher.exe",
-    "sha256": "2179f98b467d44568d7116ac67e2aa76b3c4f3c5d0795933cce8b5a719972491",
-    "size": 84917680,
-    "notes": "Nuevo: cuentas de OXXO GAMES. Creá la tuya desde «Iniciar sesión», arriba a la derecha.\nAl crear la cuenta te llega un código por email para confirmarla.\nPara jugar, instalar y actualizar no hace falta cuenta."
+    "version": "1.4.1",
+    "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.4.1/Launcher.exe",
+    "sha256": "f521fc49bd69c5002a07fdd64bd363a9dc5a728de670f9835495dd51559e997b",
+    "size": 84917840,
+    "notes": "El aviso de actualización del launcher ya no ofrece una versión anterior."
   },
   "games": [
     {
@@ -139,6 +139,16 @@
     }
   ],
   "news": [
+    {
+      "id": "launcher",
+      "name": "OXXO GAMES Launcher",
+      "version": "1.4.1",
+      "type": "parche",
+      "date": "2026-12-03T05:22:24+00:00",
+      "changes": [
+        "El aviso de actualización del launcher ya no ofrece una versión anterior."
+      ]
+    },
     {
       "id": "launcher",
       "name": "OXXO GAMES Launcher",
