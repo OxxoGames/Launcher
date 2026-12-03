@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-03T03:13:17+00:00",
+  "updated": "2026-12-03T03:27:38+00:00",
   "launcher": {
     "version": "1.3.0",
     "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.3.0/Launcher.exe",
@@ -128,17 +128,27 @@
           "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/semanita/7.webp?v=4cb35a99"
         }
       ],
-      "version": "1.0",
-      "notes": "Noche 5 (20/20/20/20)\nCambios en la interfaz\nAnimacion final",
+      "version": "1.0.1",
+      "notes": "Arreglo de dificultad noche 5",
       "exe": "UnaSemanitaEnElOxxo.exe",
-      "url": "https://github.com/OxxoGames/Launcher/releases/download/semanita-v1.0/semanita-1.0.zip",
-      "sha256": "7ac37ae2a3019d7588a11526170fea5c1516ab3d2992289748f82a25a5349090",
-      "size": 94759948,
+      "url": "https://github.com/OxxoGames/Launcher/releases/download/semanita-v1.0.1/semanita-1.0.1.zip",
+      "sha256": "c50412288da7e877f24cfbecc6c9e1101f8e98fd83ec924fb4a8ac25558057d8",
+      "size": 94759942,
       "cover": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/covers/semanita.webp?v=a94d7c16",
       "published": "2026-12-03"
     }
   ],
   "news": [
+    {
+      "id": "semanita",
+      "name": "Una semanita en el Oxxo",
+      "version": "1.0.1",
+      "type": "hotfix",
+      "date": "2026-12-03T03:27:38+00:00",
+      "changes": [
+        "Arreglo de dificultad noche 5"
+      ]
+    },
     {
       "id": "semanita",
       "name": "Una semanita en el Oxxo",
