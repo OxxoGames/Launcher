@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-03T05:22:24+00:00",
+  "updated": "2026-12-03T06:05:41+00:00",
   "launcher": {
-    "version": "1.4.1",
-    "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.4.1/Launcher.exe",
-    "sha256": "f521fc49bd69c5002a07fdd64bd363a9dc5a728de670f9835495dd51559e997b",
-    "size": 84917840,
-    "notes": "El aviso de actualización del launcher ya no ofrece una versión anterior."
+    "version": "1.5.0",
+    "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.5.0/Launcher.exe",
+    "sha256": "cdea12b051d0e410fd462610e50c60cf547bb87ab1fe1040653be0a83a99f259",
+    "size": 84935488,
+    "notes": "Nuevo: reseñas en la página de cada juego. Recomendalo o no, y contá qué te pareció.\nPara dejar una reseña hace falta una cuenta; verlas no.\nUna reseña por juego, que podés editar o borrar cuando quieras.\nLos nombres de usuario ahora son únicos."
   },
   "games": [
     {
@@ -139,6 +139,19 @@
     }
   ],
   "news": [
+    {
+      "id": "launcher",
+      "name": "OXXO GAMES Launcher",
+      "version": "1.5.0",
+      "type": "actualizacion",
+      "date": "2026-12-03T06:05:41+00:00",
+      "changes": [
+        "Nuevo: reseñas en la página de cada juego. Recomendalo o no, y contá qué te pareció.",
+        "Para dejar una reseña hace falta una cuenta; verlas no.",
+        "Una reseña por juego, que podés editar o borrar cuando quieras.",
+        "Los nombres de usuario ahora son únicos."
+      ]
+    },
     {
       "id": "launcher",
       "name": "OXXO GAMES Launcher",
