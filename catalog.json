@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-03T03:54:58+00:00",
+  "updated": "2026-12-03T05:20:14+00:00",
   "launcher": {
-    "version": "1.3.0",
-    "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.3.0/Launcher.exe",
-    "sha256": "1b31bda9ab06625e4ea4994b20b929a0e9889216a72cc4448da29d759b8f5f45",
-    "size": 84900624,
-    "notes": "Nueva sección Noticias\nCada juego muestra sus noticias en su página"
+    "version": "1.4.0",
+    "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.4.0/Launcher.exe",
+    "sha256": "2179f98b467d44568d7116ac67e2aa76b3c4f3c5d0795933cce8b5a719972491",
+    "size": 84917680,
+    "notes": "Nuevo: cuentas de OXXO GAMES. Creá la tuya desde «Iniciar sesión», arriba a la derecha.\nAl crear la cuenta te llega un código por email para confirmarla.\nPara jugar, instalar y actualizar no hace falta cuenta."
   },
   "games": [
     {
@@ -139,6 +139,18 @@
     }
   ],
   "news": [
+    {
+      "id": "launcher",
+      "name": "OXXO GAMES Launcher",
+      "version": "1.4.0",
+      "type": "actualizacion",
+      "date": "2026-12-03T05:20:14+00:00",
+      "changes": [
+        "Nuevo: cuentas de OXXO GAMES. Creá la tuya desde «Iniciar sesión», arriba a la derecha.",
+        "Al crear la cuenta te llega un código por email para confirmarla.",
+        "Para jugar, instalar y actualizar no hace falta cuenta."
+      ]
+    },
     {
       "id": "semanita",
       "name": "Una semanita en el Oxxo",
