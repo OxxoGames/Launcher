@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-04T13:52:18+00:00",
+  "updated": "2026-12-04T14:00:14+00:00",
   "launcher": {
-    "version": "1.6.0",
-    "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.6.0/Launcher.exe",
-    "sha256": "f3ad20f844bff8c3f2a02751ff2ed69ad61ba301ceb6312895818c2c31a2de1d",
-    "size": 84935808,
-    "notes": "Nuevo: las grandes actualizaciones de los juegos se marcan en azul."
+    "version": "1.7.0",
+    "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.7.0/Launcher.exe",
+    "sha256": "bd2245415d32a01dee30354100d16b60a8a3329af6e7ccadd9c5233d472b690f",
+    "size": 84937632,
+    "notes": "Nuevo: las notas de cada versión se separan en secciones, y las largas tienen un botón Ver todo."
   },
   "games": [
     {
@@ -139,6 +139,16 @@
     }
   ],
   "news": [
+    {
+      "id": "launcher",
+      "name": "OXXO GAMES Launcher",
+      "version": "1.7.0",
+      "type": "actualizacion",
+      "date": "2026-12-04T14:00:14+00:00",
+      "changes": [
+        "Nuevo: las notas de cada versión se separan en secciones, y las largas tienen un botón Ver todo."
+      ]
+    },
     {
       "id": "launcher",
       "name": "OXXO GAMES Launcher",
