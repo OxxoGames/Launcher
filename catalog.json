@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-04T02:56:12+00:00",
+  "updated": "2026-12-04T05:51:28+00:00",
   "launcher": {
     "version": "1.5.0",
     "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.5.0/Launcher.exe",
@@ -66,14 +66,14 @@
           "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/futbol7/8.webp?v=f6dad141"
         }
       ],
-      "version": "0.13",
-      "notes": "Repeticiones y detalle de goles: cámara lenta tras cada gol (saltable o desactivable) y cronología que indica cómo fue la jugada (cabezazo, contraataque, tiro libre, etc.)\nTácticas mejoradas: editá el puesto de cada casilla por línea (con bandas emparejadas), dibujo dinámico en vivo y variantes propias de la IA\nPosiciones entrenables: sumá una segunda posición natural en 3-4 meses enfocando el entrenamiento en el nuevo puesto\nCeremonias y títulos: consagración matemática el mismo día y festejos rediseñados de Liga y Copa con trofeo, confeti del club y tarjetas de campaña\nHistorial ampliado: tabla de campeones históricos de Liga y registro cara a cara completo contra cada rival\nBalance de partidos: promedio estable de ~3 goles, más cabezazos y llegadas de volantes, menos goleadas y equipos que cierran líneas al perder por 3 o más\nContratos mejorados: adiós a las contraofertas absurdas en fichajes, renovaciones y libres; años negociables y 25 % extra por cada escalón de rol menor\nCantera y evolución: juveniles con mayor proyección y resumen de temporada completo incluyendo la pretemporada\nInterfaz y bugs corregidos: goles sobre la hora visibles, descuento corregido, Historial con scroll, listas sin cortes, ficha de jugador ajustada y fechas viejas arregladas",
+      "version": "0.14.1",
+      "notes": "Presupuesto de fichajes, límite salarial y objetivos de la directiva por temporada\nBarra para mover fondos entre fichajes y salarios, y 75 % de reinversión en ventas\nSanciones por caja en rojo (sin compras y venta obligada a las 8 semanas) y frenos a clubes ricos\nNuevas tarjetas «Directiva» y «Presupuestos» en Finanzas\nSistema de personalidad con 7 rasgos evolutivos y nuevo valor «Vida social»\nPotencial dinámico según minutos, rendimiento, hábitos, instalaciones y entrenadores\nSistema de ojeo por rangos, pestaña «Seguimiento», informes al correo e IA con ojeadores\nArreglos económicos (contratos sin prima en negativo y fin de temporada)\nArreglos de interfaz (scroll en todas las pantallas, memoria en «Volver», noticias y gráficos de evolución)",
       "exe": "OsvaldoManager27.exe",
-      "url": "https://github.com/OxxoGames/Launcher/releases/download/futbol7-v0.13/futbol7-0.13.zip",
-      "sha256": "6b726dcd8bdabe87f425e634fc8aae2faf39523e3cf996bb33e337e22651c5a3",
-      "size": 40331683,
+      "url": "https://github.com/OxxoGames/Launcher/releases/download/futbol7-v0.14.1/futbol7-0.14.1.zip",
+      "sha256": "4e74360eba7da9450c544e9a171519d825a53fdc03ef7bbd05e6dae2e56f5fde",
+      "size": 40384146,
       "cover": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/covers/futbol7.webp?v=cd446d1f",
-      "published": "2026-12-03"
+      "published": "2026-12-04"
     },
     {
       "id": "semanita",
@@ -139,6 +139,24 @@
     }
   ],
   "news": [
+    {
+      "id": "futbol7",
+      "name": "Osvaldo Manager 27",
+      "version": "0.14.1",
+      "type": "actualizacion",
+      "date": "2026-12-04T05:51:28+00:00",
+      "changes": [
+        "Presupuesto de fichajes, límite salarial y objetivos de la directiva por temporada",
+        "Barra para mover fondos entre fichajes y salarios, y 75 % de reinversión en ventas",
+        "Sanciones por caja en rojo (sin compras y venta obligada a las 8 semanas) y frenos a clubes ricos",
+        "Nuevas tarjetas «Directiva» y «Presupuestos» en Finanzas",
+        "Sistema de personalidad con 7 rasgos evolutivos y nuevo valor «Vida social»",
+        "Potencial dinámico según minutos, rendimiento, hábitos, instalaciones y entrenadores",
+        "Sistema de ojeo por rangos, pestaña «Seguimiento», informes al correo e IA con ojeadores",
+        "Arreglos económicos (contratos sin prima en negativo y fin de temporada)",
+        "Arreglos de interfaz (scroll en todas las pantallas, memoria en «Volver», noticias y gráficos de evolución)"
+      ]
+    },
     {
       "id": "futbol7",
       "name": "Osvaldo Manager 27",
