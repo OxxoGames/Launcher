@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-04T14:00:14+00:00",
+  "updated": "2026-12-04T14:02:04+00:00",
   "launcher": {
     "version": "1.7.0",
     "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.7.0/Launcher.exe",
@@ -66,12 +66,13 @@
           "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/futbol7/8.webp?v=f6dad141"
         }
       ],
-      "version": "0.14.1",
-      "notes": "Presupuesto de fichajes, límite salarial y objetivos de la directiva por temporada\nBarra para mover fondos entre fichajes y salarios, y 75 % de reinversión en ventas\nSanciones por caja en rojo (sin compras y venta obligada a las 8 semanas) y frenos a clubes ricos\nNuevas tarjetas «Directiva» y «Presupuestos» en Finanzas\nSistema de personalidad con 7 rasgos evolutivos y nuevo valor «Vida social»\nPotencial dinámico según minutos, rendimiento, hábitos, instalaciones y entrenadores\nSistema de ojeo por rangos, pestaña «Seguimiento», informes al correo e IA con ojeadores\nArreglos económicos (contratos sin prima en negativo y fin de temporada)\nArreglos de interfaz (scroll en todas las pantallas, memoria en «Volver», noticias y gráficos de evolución)",
+      "version": "0.15",
+      "type": "gran",
+      "notes": "Cada club tiene ahora su propio DT, con nombre, edad, estilo, atributos, contrato, sueldo e historial.\nFicha nueva del DT, a la que se llega desde el club, el cuerpo técnico y la Carrera.\nEl estilo de cada DT cambia cómo juega su equipo y a quién ficha.\nHay una bolsa de DTs libres que se renueva en cada pretemporada, y los más veteranos se retiran.\nLa directiva te pone objetivos de liga, copa y finanzas según lo que se espera del club.\nLa directiva tiene una confianza en vos que revisa todos los meses, y te manda un informe con los motivos.\nTe pueden echar si los resultados no acompañan, y cobrás indemnización.\nPodés negociar el objetivo de liga una vez antes del primer partido, a cambio de parte del presupuesto de fichajes.\nMercado de DTs: los clubes con el puesto vacante ponen un interino y después buscan reemplazo, aunque sea sacándole el DT a otro club.\nNueva pantalla Carrera: recibís ofertas de otros clubes, que podés aceptar, rechazar o negociar, y también podés postularte o renunciar.\nModo sin club: podés avanzar el tiempo esperando ofertas, y si en la pretemporada seguís sin trabajo te llama algún club chico.\nTarjeta de la directiva en Inicio y en Finanzas.\nAl cambiar de club se cierran sin castigo las negociaciones, promesas y pases que quedaron a medias.\nLos contratos muestran la fecha exacta en que terminan.\nLas partidas viejas se actualizan solas: cada club recibe su DT y se cuentan los partidos ya jugados.\nFinanzas no contaba el sueldo del DT en los gastos fijos.\nInicio y Finanzas calculaban los salarios de forma distinta.\nA un DT recién llegado se lo juzgaba por los partidos de su antecesor.\nUn club podía volver a llamar a un DT al que no le había renovado el contrato.\nUn contrato de «1 temporada» firmado a mitad de año terminaba esa misma temporada.",
       "exe": "OsvaldoManager27.exe",
-      "url": "https://github.com/OxxoGames/Launcher/releases/download/futbol7-v0.14.1/futbol7-0.14.1.zip",
-      "sha256": "4e74360eba7da9450c544e9a171519d825a53fdc03ef7bbd05e6dae2e56f5fde",
-      "size": 40384146,
+      "url": "https://github.com/OxxoGames/Launcher/releases/download/futbol7-v0.15/futbol7-0.15.zip",
+      "sha256": "68715de43b14b6bed7824a4d9ffbd64bfc12cbb9c1aadfcc2c945b25be3cebbb",
+      "size": 40507316,
       "cover": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/covers/futbol7.webp?v=cd446d1f",
       "published": "2026-12-04"
     },
@@ -139,6 +140,72 @@
     }
   ],
   "news": [
+    {
+      "id": "futbol7",
+      "name": "Osvaldo Manager 27",
+      "version": "0.15",
+      "type": "gran",
+      "date": "2026-12-04T14:02:04+00:00",
+      "changes": [
+        "Cada club tiene ahora su propio DT, con nombre, edad, estilo, atributos, contrato, sueldo e historial.",
+        "Ficha nueva del DT, a la que se llega desde el club, el cuerpo técnico y la Carrera.",
+        "El estilo de cada DT cambia cómo juega su equipo y a quién ficha.",
+        "Hay una bolsa de DTs libres que se renueva en cada pretemporada, y los más veteranos se retiran.",
+        "La directiva te pone objetivos de liga, copa y finanzas según lo que se espera del club.",
+        "La directiva tiene una confianza en vos que revisa todos los meses, y te manda un informe con los motivos.",
+        "Te pueden echar si los resultados no acompañan, y cobrás indemnización.",
+        "Podés negociar el objetivo de liga una vez antes del primer partido, a cambio de parte del presupuesto de fichajes.",
+        "Mercado de DTs: los clubes con el puesto vacante ponen un interino y después buscan reemplazo, aunque sea sacándole el DT a otro club.",
+        "Nueva pantalla Carrera: recibís ofertas de otros clubes, que podés aceptar, rechazar o negociar, y también podés postularte o renunciar.",
+        "Modo sin club: podés avanzar el tiempo esperando ofertas, y si en la pretemporada seguís sin trabajo te llama algún club chico.",
+        "Tarjeta de la directiva en Inicio y en Finanzas.",
+        "Al cambiar de club se cierran sin castigo las negociaciones, promesas y pases que quedaron a medias.",
+        "Los contratos muestran la fecha exacta en que terminan.",
+        "Las partidas viejas se actualizan solas: cada club recibe su DT y se cuentan los partidos ya jugados.",
+        "Finanzas no contaba el sueldo del DT en los gastos fijos.",
+        "Inicio y Finanzas calculaban los salarios de forma distinta.",
+        "A un DT recién llegado se lo juzgaba por los partidos de su antecesor.",
+        "Un club podía volver a llamar a un DT al que no le había renovado el contrato.",
+        "Un contrato de «1 temporada» firmado a mitad de año terminaba esa misma temporada."
+      ],
+      "sections": [
+        {
+          "title": "Agregados",
+          "items": [
+            "Cada club tiene ahora su propio DT, con nombre, edad, estilo, atributos, contrato, sueldo e historial.",
+            "Ficha nueva del DT, a la que se llega desde el club, el cuerpo técnico y la Carrera.",
+            "El estilo de cada DT cambia cómo juega su equipo y a quién ficha.",
+            "Hay una bolsa de DTs libres que se renueva en cada pretemporada, y los más veteranos se retiran.",
+            "La directiva te pone objetivos de liga, copa y finanzas según lo que se espera del club.",
+            "La directiva tiene una confianza en vos que revisa todos los meses, y te manda un informe con los motivos.",
+            "Te pueden echar si los resultados no acompañan, y cobrás indemnización.",
+            "Podés negociar el objetivo de liga una vez antes del primer partido, a cambio de parte del presupuesto de fichajes.",
+            "Mercado de DTs: los clubes con el puesto vacante ponen un interino y después buscan reemplazo, aunque sea sacándole el DT a otro club.",
+            "Nueva pantalla Carrera: recibís ofertas de otros clubes, que podés aceptar, rechazar o negociar, y también podés postularte o renunciar.",
+            "Modo sin club: podés avanzar el tiempo esperando ofertas, y si en la pretemporada seguís sin trabajo te llama algún club chico.",
+            "Tarjeta de la directiva en Inicio y en Finanzas."
+          ]
+        },
+        {
+          "title": "Mejoras",
+          "items": [
+            "Al cambiar de club se cierran sin castigo las negociaciones, promesas y pases que quedaron a medias.",
+            "Los contratos muestran la fecha exacta en que terminan.",
+            "Las partidas viejas se actualizan solas: cada club recibe su DT y se cuentan los partidos ya jugados."
+          ]
+        },
+        {
+          "title": "Bugs corregidos",
+          "items": [
+            "Finanzas no contaba el sueldo del DT en los gastos fijos.",
+            "Inicio y Finanzas calculaban los salarios de forma distinta.",
+            "A un DT recién llegado se lo juzgaba por los partidos de su antecesor.",
+            "Un club podía volver a llamar a un DT al que no le había renovado el contrato.",
+            "Un contrato de «1 temporada» firmado a mitad de año terminaba esa misma temporada."
+          ]
+        }
+      ]
+    },
     {
       "id": "launcher",
       "name": "OXXO GAMES Launcher",
