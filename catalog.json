@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-04T05:51:28+00:00",
+  "updated": "2026-12-04T13:52:18+00:00",
   "launcher": {
-    "version": "1.5.0",
-    "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.5.0/Launcher.exe",
-    "sha256": "cdea12b051d0e410fd462610e50c60cf547bb87ab1fe1040653be0a83a99f259",
-    "size": 84935488,
-    "notes": "Nuevo: reseñas en la página de cada juego. Recomendalo o no, y contá qué te pareció.\nPara dejar una reseña hace falta una cuenta; verlas no.\nUna reseña por juego, que podés editar o borrar cuando quieras.\nLos nombres de usuario ahora son únicos."
+    "version": "1.6.0",
+    "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.6.0/Launcher.exe",
+    "sha256": "f3ad20f844bff8c3f2a02751ff2ed69ad61ba301ceb6312895818c2c31a2de1d",
+    "size": 84935808,
+    "notes": "Nuevo: las grandes actualizaciones de los juegos se marcan en azul."
   },
   "games": [
     {
@@ -139,6 +139,16 @@
     }
   ],
   "news": [
+    {
+      "id": "launcher",
+      "name": "OXXO GAMES Launcher",
+      "version": "1.6.0",
+      "type": "actualizacion",
+      "date": "2026-12-04T13:52:18+00:00",
+      "changes": [
+        "Nuevo: las grandes actualizaciones de los juegos se marcan en azul."
+      ]
+    },
     {
       "id": "futbol7",
       "name": "Osvaldo Manager 27",
