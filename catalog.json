@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-04T14:02:04+00:00",
+  "updated": "2026-12-05T18:15:40+00:00",
   "launcher": {
     "version": "1.7.0",
     "url": "https://github.com/OxxoGames/Launcher/releases/download/launcher-v1.7.0/Launcher.exe",
@@ -66,15 +66,15 @@
           "url": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/media/futbol7/8.webp?v=f6dad141"
         }
       ],
-      "version": "0.15",
-      "type": "gran",
-      "notes": "Cada club tiene ahora su propio DT, con nombre, edad, estilo, atributos, contrato, sueldo e historial.\nFicha nueva del DT, a la que se llega desde el club, el cuerpo técnico y la Carrera.\nEl estilo de cada DT cambia cómo juega su equipo y a quién ficha.\nHay una bolsa de DTs libres que se renueva en cada pretemporada, y los más veteranos se retiran.\nLa directiva te pone objetivos de liga, copa y finanzas según lo que se espera del club.\nLa directiva tiene una confianza en vos que revisa todos los meses, y te manda un informe con los motivos.\nTe pueden echar si los resultados no acompañan, y cobrás indemnización.\nPodés negociar el objetivo de liga una vez antes del primer partido, a cambio de parte del presupuesto de fichajes.\nMercado de DTs: los clubes con el puesto vacante ponen un interino y después buscan reemplazo, aunque sea sacándole el DT a otro club.\nNueva pantalla Carrera: recibís ofertas de otros clubes, que podés aceptar, rechazar o negociar, y también podés postularte o renunciar.\nModo sin club: podés avanzar el tiempo esperando ofertas, y si en la pretemporada seguís sin trabajo te llama algún club chico.\nTarjeta de la directiva en Inicio y en Finanzas.\nAl cambiar de club se cierran sin castigo las negociaciones, promesas y pases que quedaron a medias.\nLos contratos muestran la fecha exacta en que terminan.\nLas partidas viejas se actualizan solas: cada club recibe su DT y se cuentan los partidos ya jugados.\nFinanzas no contaba el sueldo del DT en los gastos fijos.\nInicio y Finanzas calculaban los salarios de forma distinta.\nA un DT recién llegado se lo juzgaba por los partidos de su antecesor.\nUn club podía volver a llamar a un DT al que no le había renovado el contrato.\nUn contrato de «1 temporada» firmado a mitad de año terminaba esa misma temporada.",
+      "version": "0.15.1",
+      "type": "hotfix",
+      "notes": "Arreglo de escudos en mail\nArreglo de opcion nueva partida en configuración",
       "exe": "OsvaldoManager27.exe",
-      "url": "https://github.com/OxxoGames/Launcher/releases/download/futbol7-v0.15/futbol7-0.15.zip",
-      "sha256": "68715de43b14b6bed7824a4d9ffbd64bfc12cbb9c1aadfcc2c945b25be3cebbb",
-      "size": 40507316,
+      "url": "https://github.com/OxxoGames/Launcher/releases/download/futbol7-v0.15.1/futbol7-0.15.1.zip",
+      "sha256": "4bef2c854ee0246fb3a5cdc7dcc15fcd6e27e0ba25a798d379ae7b9d38ad0fae",
+      "size": 40507934,
       "cover": "https://raw.githubusercontent.com/OxxoGames/Launcher/main/covers/futbol7.webp?v=cd446d1f",
-      "published": "2026-12-04"
+      "published": "2026-12-05"
     },
     {
       "id": "semanita",
@@ -140,6 +140,17 @@
     }
   ],
   "news": [
+    {
+      "id": "futbol7",
+      "name": "Osvaldo Manager 27",
+      "version": "0.15.1",
+      "type": "hotfix",
+      "date": "2026-12-05T18:15:40+00:00",
+      "changes": [
+        "Arreglo de escudos en mail",
+        "Arreglo de opcion nueva partida en configuración"
+      ]
+    },
     {
       "id": "futbol7",
       "name": "Osvaldo Manager 27",
